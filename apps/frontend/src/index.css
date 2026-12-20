@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-midnight: #06132f;
+  --color-navy: #0b1b3a;
+  --color-gold: #e9b84c;
+  --color-ice: #f1f6ff;
+  --color-ink: #172033;
+  --color-muted: #64748b;
+  --font-sans: "DM Sans", Inter, Arial, sans-serif;
+}
+
+:root {
+  font-family: var(--font-sans);
+  color: #172033;
+  background: #f7f9fc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 360px;
+  margin: 0;
+  background: #f7f9fc;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  color: #06132f;
+  background: #f5e4b7;
+}
+
+:focus-visible {
+  outline: 3px solid #d5aa45;
+  outline-offset: 3px;
+}

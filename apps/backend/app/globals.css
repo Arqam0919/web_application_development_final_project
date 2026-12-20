@@ -1,0 +1,11 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 2rem;
+  background: #f7f8f6;
+  color: #172f2a;
+  font-family: Arial, sans-serif;
+}
